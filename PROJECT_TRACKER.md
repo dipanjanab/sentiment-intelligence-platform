@@ -118,3 +118,11 @@ Update this file in the same commit or PR that completes a deliverable or change
 
 ## Definition of done
 A task is done only when acceptance criteria, tests/validation, documentation, data safety, and reproducibility requirements are met. Link the relevant issue, commit, PR, experiment, or screenshot.
+
+## GitHub issue links
+- [#1 — Sentiment approach research and architecture decision](https://github.com/dipanjanab/sentiment-intelligence-platform/issues/1)
+- [#2 — Product requirements and operating constraints](https://github.com/dipanjanab/sentiment-intelligence-platform/issues/2)
+- [#3 — Dataset selection and reproducible evaluation protocol](https://github.com/dipanjanab/sentiment-intelligence-platform/issues/3)
+
+## Repository setup note
+The initial documentation package and GitHub issue templates have been committed. Issue labels, GitHub milestones, and a project board remain to be configured; M0 is therefore not yet complete.
